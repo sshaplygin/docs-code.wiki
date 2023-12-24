@@ -1,1 +1,1 @@
-Welcome to the ru-doc-code wiki!
+Welcome to the docs-code wiki!
